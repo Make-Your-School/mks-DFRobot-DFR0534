@@ -4,7 +4,7 @@ Das Modul spielt nacheinander drei Sound-Dateien ab.
 
 - verbinde die serielle Schnittstelle des Moduls mit den Pins A0 (Arduino empfängt) und A1 (Arduino sendet)
 - schließe die Stromversorgung und einen Lautsprecher an das Modul an
-- installiere die benötigte Library (im Sketch eingebunden mit `DFR0534.h`)
+- installiere die Library `DFR0534` mit dem Library-Manager
 - kopiere die Sound-Dateien auf das Modul
 - lade den Beispiel-Code auf den Arduino
 
