@@ -28,7 +28,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("DFR0534_minimal.ino");
+    Serial.println("MP3_Modul-minimal.ino");
 
     // das Modul spricht mit 9600 (nicht 115200)
     mp3Seriell.begin(9600);
