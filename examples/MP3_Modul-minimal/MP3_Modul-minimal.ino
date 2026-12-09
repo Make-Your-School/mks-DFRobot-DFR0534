@@ -1,5 +1,6 @@
 // minimal Beispiel für das MP3 Modul DFR0534.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-DFRobot-DFR0534
 
 #include <DFR0534.h>
 #include <SoftwareSerial.h>
