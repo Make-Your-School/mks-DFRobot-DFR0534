@@ -87,6 +87,10 @@ Dann erscheint es wie ein USB-Stick (Massenspeicher) im Datei-Explorer.
 Über diesen können dann die Sounds im MP3 oder WAV Format auf das Modul kopiert werden.
 Es stehen maximal 8MB Speicherplatz zu Verfügung.
 
+> [!wichtig]
+> Es muss ein USB-Daten-Kabel verwendet werden.
+> Insbesondere Powerbanks liegen oft reine USB-Stromkabel bei, die zur Verbindung des Moduls mit dem PC nicht ausreichen.
+
 Bei den Datei-Bezeichnungen bitte darauf achten, dass diese:
 
 - maximal 8 Zeichen haben.
